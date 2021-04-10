@@ -5,8 +5,7 @@
 * **/DrawIt Leave** - _Leave from the current game (Connect to lobby server)._
 * **/DrawIt Skip** - `DrawIt.Skip` - _Skip word, when drawer._
 * **/DrawIt QuickJoin** - _Join the game which has the most players._
-* **/DrawIt Menu (Games|Spectate)** - _Open the games or spectate games menu._
-* **/DrawIt Spectate (Teleporter|Leave) - _Open teleporter menu or leave from current._
+* **/DrawIt Menu (Games|Spectate|Teleporter)** - _Open the games or spectate games menu._
 
 ### Utility Commands:
 * **/DrawIt SetMainLobby** - `DrawIt.SetMainLobby` - _Set main lobby location._
