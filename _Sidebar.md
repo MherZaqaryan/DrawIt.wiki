@@ -13,4 +13,4 @@
 
 ### Hooks
 
-* [PlaceholderAPI]()
+* [PlaceholderAPI](https://github.com/MherZaqaryan/DrawIt/wiki/PlaceholderAPI)
