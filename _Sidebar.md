@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/MherZaqaryan/DrawIt/wiki)
 * [Features](https://github.com/MherZaqaryan/DrawIt/wiki/Features)
-* [Setup & Gameplay]()
+* [Setup & Gameplay](https://github.com/MherZaqaryan/DrawIt/wiki/Setup-&-Gameplay)
 
 ### Configuration
 
