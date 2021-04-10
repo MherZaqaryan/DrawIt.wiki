@@ -1,7 +1,7 @@
 ### Introduction
 
 * [Home](https://github.com/MherZaqaryan/DrawIt/wiki)
-* [Features]()
+* [Features](https://github.com/MherZaqaryan/DrawIt/wiki/Features)
 * [Setup & Gameplay]()
 
 ### Configuration
