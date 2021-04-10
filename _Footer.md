@@ -1,1 +1,1 @@
-If you have some questions about this page, feel free to ask a question in the [Support Discord](https://discord.gg/vDdsBCe)
+If you have some questions about plugin, feel free to ask a question in the [Support Discord](https://discord.gg/vDdsBCe)
