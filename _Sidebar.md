@@ -1,6 +1,16 @@
+### Introduction
+
+* [Home]()
+* [Features]()
+* [Setup & Gameplay]()
+
 ### Configuration
 
 * [Config.yml](https://github.com/MherZaqaryan/DrawIt/wiki/Configuration-File-Config.yml)
 * [Messages.yml](https://github.com/MherZaqaryan/DrawIt/wiki/Configuration-File-Messages.yml)
 * [Words.yml](https://github.com/MherZaqaryan/DrawIt/wiki/Configuration-File-Words.yml)
 * [Game.yml](https://github.com/MherZaqaryan/DrawIt/wiki/Configuration-File-Game.yml)
+
+### Hooks
+
+* [PlaceholderAPI]()
