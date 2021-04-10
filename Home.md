@@ -1,7 +1,7 @@
 # DrawIt Minigame Wiki By MrIronMan (MherZaqaryan)
 
-Spigot: https://www.spigotmc.org/resources/
-Discord: https://discord.gg/vDdsBCe
+* **Spigot:** https://www.spigotmc.org/resources/
+* **Discord:** https://discord.gg/vDdsBCe
 
 ## What Is DrawIt?
 
