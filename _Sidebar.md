@@ -1,6 +1,6 @@
 ### Introduction
 
-* [Home]()
+* [Home](https://github.com/MherZaqaryan/DrawIt/wiki)
 * [Features]()
 * [Setup & Gameplay]()
 
