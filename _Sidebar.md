@@ -1,6 +1,6 @@
 # Configuration
 
-Config.yml
-Messages.yml
-Words.yml
-Game.yml
+* Config.yml
+* Messages.yml
+* Words.yml
+* Game.yml
