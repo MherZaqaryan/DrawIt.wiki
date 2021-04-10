@@ -1,5 +1,7 @@
 # Commands & Permissions
 
+* **/DrawIt** - `DrawIt.Main` - _Display all commands._
+
 ### Main Commands:
 * **/DrawIt Join (Game)** - _Join a specified game._
 * **/DrawIt Leave** - _Leave from the current game (Connect to lobby server)._
