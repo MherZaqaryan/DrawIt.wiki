@@ -11,7 +11,7 @@
 
 ### Utility Commands:
 * **/DrawIt SetMainLobby** - `DrawIt.SetMainLobby` - _Set main lobby location._
-* **/DrawIt Start** - `DrawIt.ForceStart` - _Force start game when there is not enough players._
+* **/DrawIt Start** - `DrawIt.ForceStart` - _Force start the game when there is not enough players._
 * **/DrawIt Reload** - `DrawIt.Reload` - _Reload all configuration files (Config.yml, Messages.yml, Words.yml)._
 * **/DrawIt BuildMode** - `DrawIt.BuildMode` - _Enable/disable build mode._
 * **/DrawIt AddPoints (Player) (Amount)** - `DrawIt.AddPoints` - _Add player points._
