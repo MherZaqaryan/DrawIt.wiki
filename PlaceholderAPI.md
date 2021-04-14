@@ -8,5 +8,8 @@
 * **%drawit_correct_guesses%** - _Display player total correct guesses._
 * **%drawit_incorrect_guesses%** - _Display player total incorrect guesses._
 * **%drawit_skips%** - _Display player skips._
+
+### Player
+
 * **%drawit_points_formatted%** - _Display player points formatted._
 
