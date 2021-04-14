@@ -14,7 +14,7 @@
 * **/DrawIt Start** - `DrawIt.ForceStart` - _Force start game when there is not enough players._
 * **/DrawIt Reload** - `DrawIt.Reload` - _Reload all configuration files (Config.yml, Messages.yml, Words.yml)._
 * **/DrawIt BuildMode** - `DrawIt.BuildMode` - _Enable/disable build mode._
-* **/DrawIt AddPoints** - `DrawIt.AddPoints` - _Add player points._
+* **/DrawIt AddPoints (Player) (Amount)** - `DrawIt.AddPoints` - _Add player points._
 
 ### Setup 
 * **/DrawIt Setup (World|Exit)** - `DrawIt.Setup` - _Start setup a new game or exit from current._
