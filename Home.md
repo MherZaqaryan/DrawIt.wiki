@@ -1,6 +1,6 @@
 # DrawIt Minigame Wiki By MrIronMan (MherZaqaryan)
 
-**Spigot Resource:** _https://www.spigotmc.org/resources/_
+**Spigot Resource:** _https://www.spigotmc.org/resources/91425_
 
 **Discord Support:** _https://discord.gg/vDdsBCe_
 
@@ -58,7 +58,7 @@ In DrawIt, you and 7 other players battle it out to be the best drawers and gues
 
 # Installation, Setup, And Gameplay
 
-https://youtube.com/
+https://www.youtube.com/watch?v=hqLPuHby6UI
 
 # DrawIt Statistic By bStats
 
