@@ -5,7 +5,10 @@
 * Customize Sounds
 * Customize Messages
 * Customize Scoreboards
+* Customize Menus
 * Customize Player Ranking
+* Custom Lobby, Waiting Game, Or Spectator Items
+* Fully Customizable
 * Thin Brush
 * Thick Brush
 * Spray Canvas
