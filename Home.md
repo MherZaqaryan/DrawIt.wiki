@@ -56,7 +56,7 @@ In DrawIt, you and 7 other players battle it out to be the best drawers and gues
 ![Fill Can](https://imgur.com/2KSXIAA.gif)
 ![Burn Canvas](https://imgur.com/441omFw.gif)
 
-# Installation, Setup And Gameplay
+# Installation, Setup, And Gameplay
 
 https://youtube.com/
 
