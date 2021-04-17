@@ -1,11 +1,11 @@
 ### Version: 1.0
 ***
-```yaml
-# When player is not in game and ran /DrawIt Leave it will connect to lobby server.
+```YAML
+# When a player is not in-game and ran /DrawIt Leave it will connect to the lobby server.
 lobby-server: lobby
 
 
-#This is mysql server if you want to collect data to mysql (Default: SQLite)
+#This is a MySQL if you want to collect data enable it (Default: SQLite)
 mysql:
   enabled: false
   host: localhost
@@ -15,7 +15,7 @@ mysql:
   password: pass
 
 
-#Enable to see formatted chat
+#Enable to see the formatted chat
 use-chat-format: true
 
 
