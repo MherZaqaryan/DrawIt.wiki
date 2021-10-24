@@ -1,5 +1,5 @@
 ## This is a full video about plugin setup and gameplay
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/hqLPuHby6UI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/hqLPuHby6UI/0.jpg)](https://www.youtube.com/watch?v=hqLPuHby6UI)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/FQu7xRTLFsc/0.jpg)](https://www.youtube.com/watch?v=FQu7xRTLFsc)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/FQu7xRTLFsc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
